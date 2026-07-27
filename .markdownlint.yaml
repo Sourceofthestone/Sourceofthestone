@@ -1,0 +1,12 @@
+default: true
+
+# The profile README intentionally opens with the emoji-bullet bio list,
+# not a top-level heading.
+MD041: false
+
+# The bio's contact line is a plain-text email, not a link to flag.
+MD034: false
+
+# Bio lines and the GitHub-generated boilerplate comment aren't prose
+# that should wrap at 80 columns.
+MD013: false
